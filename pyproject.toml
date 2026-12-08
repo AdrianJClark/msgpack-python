@@ -1,5 +1,7 @@
 [build-system]
-requires = ["setuptools >= 78.1.1"]
+requires = [
+    "setuptools >= 78.1.1",
+    "Cython",]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -27,9 +29,6 @@ Documentation = "https://msgpack-python.readthedocs.io/"
 Repository = "https://github.com/msgpack/msgpack-python/"
 Tracker = "https://github.com/msgpack/msgpack-python/issues"
 Changelog = "https://github.com/msgpack/msgpack-python/blob/main/CHANGELOG.md"
-
-[tool.cibuildwheel]
-before-build = "make cython"
 
 [tool.setuptools]
 # Do not install C/C++/Cython source files
