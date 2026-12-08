@@ -28,6 +28,9 @@ Repository = "https://github.com/msgpack/msgpack-python/"
 Tracker = "https://github.com/msgpack/msgpack-python/issues"
 Changelog = "https://github.com/msgpack/msgpack-python/blob/main/CHANGELOG.md"
 
+[tool.cibuildwheel]
+before-build = "make cython"
+
 [tool.setuptools]
 # Do not install C/C++/Cython source files
 include-package-data = false
